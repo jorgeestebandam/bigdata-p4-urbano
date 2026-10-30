@@ -12,7 +12,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 import requests
 
-RAIZ = Path(__file__).resolve().parent.parent   # ajusta según dónde pongas el script
+RAIZ = Path(__file__).resolve().parent.parent.parent   
 DESTINO = RAIZ / "data" / "raw" / "calidad_aire" / "historico"
 
 CKAN = "https://opendata.vlci.valencia.es"     

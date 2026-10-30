@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 logging.basicConfig(level=logging.INFO,format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("recolector")
 
-RAIZ = Path(__file__).resolve().parent.parent.parent  
+RAIZ = Path(__file__).resolve().parent.parent.parent.parent  
 load_dotenv(RAIZ / ".env")
 DATA_DIR = RAIZ / "data" / "raw"
 
