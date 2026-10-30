@@ -4,7 +4,7 @@ import requests
 from pathlib import Path
 
 url = "https://geoportal.valencia.es/server/rest/services/OPENDATA/Trafico/MapServer/188/query?where=1=1&outFields=*&f=json"
-CARPETA_DESTINO = Path(r"C:\Users\Jorge Esteban Garcia\Desktop\BIG DATA\bigdata-p4-urbano\data\raw")
+CARPETA_DESTINO = Path(r"C:\Users\Jorge Esteban Garcia\Desktop\BIG DATA\bigdata-p4-urbano\data\raw\mini_ejercicio")
 
 def descargar_datos(url):
     response = requests.get(url,timeout=60)

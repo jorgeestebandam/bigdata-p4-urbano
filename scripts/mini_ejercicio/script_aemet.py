@@ -10,7 +10,7 @@ load_dotenv()
 API_KEY_AEMET = os.getenv("API_KEY_AEMET")
 
 CARPETA_DESTINO = Path(
-    r"C:\Users\Jorge Esteban Garcia\Desktop\BIG DATA\bigdata-p4-urbano\data\raw"
+    r"C:\Users\Jorge Esteban Garcia\Desktop\BIG DATA\bigdata-p4-urbano\data\raw\mini_ejercicio"
 )
 
 
