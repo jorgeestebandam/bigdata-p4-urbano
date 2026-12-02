@@ -71,6 +71,9 @@ Pendiente de completar cuando se defina el `docker-compose.yml` y la infraestruc
 
 ### [Bloque 0 · Entorno ](./documentacion/bloque_0.md)
 ### [Bloque 1 · Ingesta de datos ](./documentacion/bloque_1.md)
+### [Bloque 3 · Data Lake ](./documentacion/bloque_3.md)
+
+> Data Lake desplegado: MinIO en Docker con el bucket `datalake` creado. La captura de la consola web está en el documento del bloque.
 
 
 ## Equipo
